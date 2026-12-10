@@ -31,3 +31,4 @@ proxies that tunnel HTTPS traffic via `CONNECT`, so they are published as
 
 To the extent possible under law, proxycheck.app has waived all copyright and
 related or neighboring rights to this proxy list. See `LICENSE` (CC0 1.0).
+http://66.252.54.34:80
